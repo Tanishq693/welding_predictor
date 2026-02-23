@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Welding Predictor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>🔧 AI Welding Quality Predictor</h1>
+
+        <div class="form-grid">
+            <input type="number" id="gas" placeholder="Gas Flow Rate">
+            <input type="number" id="angle" placeholder="Torch Angle">
+            <input type="number" id="filler" placeholder="Filler Used (0/1)">
+            <input type="number" id="pass" placeholder="Welding Pass (1/2)">
+            <input type="number" id="flux" placeholder="Flux Used (0/1)">
+            <input type="number" id="root" placeholder="Root Gap">
+            <input type="number" id="arc" placeholder="Arc Gap">
+            <input type="number" id="heat" placeholder="Heat Input">
+        </div>
+
+        <button onclick="predict()">Predict Weld Quality</button>
+
+        <div class="results">
+            <h2>Predictions</h2>
+            <pre id="output">Waiting for prediction...</pre>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
