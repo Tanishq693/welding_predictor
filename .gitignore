@@ -8,12 +8,6 @@ __pycache__/
 *.pyc
 *.pyo
 
-# Model files (optional: ignore if large)
-*.pkl
-
-# Dataset files (optional if large/private)
-data/
-
 # OS files
 .DS_Store
 Thumbs.db
